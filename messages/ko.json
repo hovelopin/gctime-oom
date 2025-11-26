@@ -1,0 +1,25 @@
+{
+  "common": {
+    "title": "Next.js TanStack 예제",
+    "description": "Next.js와 TanStack Query를 사용한 예제 프로젝트"
+  },
+  "user": {
+    "title": "Next.js + TanStack Query 예제",
+    "userList": "사용자 목록",
+    "recentPosts": "최근 게시글",
+    "loading": "로딩 중...",
+    "error": "오류가 발생했습니다",
+    "errorPrefix": "오류:",
+    "authorId": "작성자 ID:",
+    "userData": "사용자 데이터",
+    "postData": "게시글 데이터",
+    "status": "상태:",
+    "dataCount": "데이터 개수:",
+    "statusLoading": "로딩 중",
+    "statusError": "오류",
+    "statusSuccess": "성공",
+    "tanstackQueryStatus": "TanStack Query 상태",
+    "count": "개"
+  }
+}
+

@@ -1,0 +1,25 @@
+{
+  "common": {
+    "title": "Next.js TanStack Example",
+    "description": "Example project using Next.js and TanStack Query"
+  },
+  "user": {
+    "title": "Next.js + TanStack Query Example",
+    "userList": "User List",
+    "recentPosts": "Recent Posts",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "errorPrefix": "Error:",
+    "authorId": "Author ID:",
+    "userData": "User Data",
+    "postData": "Post Data",
+    "status": "Status:",
+    "dataCount": "Data Count:",
+    "statusLoading": "Loading",
+    "statusError": "Error",
+    "statusSuccess": "Success",
+    "tanstackQueryStatus": "TanStack Query Status",
+    "count": "items"
+  }
+}
+
